@@ -10,7 +10,7 @@ tags:
 - japanese/daily_travel
 status: active
 previous_day: '[[Day_33_Chunking_Training]]'
-next_day: None
+next_day: '[[Day_35_Chunking_Training]]'
 target_patterns:
 - 〜かねない
 - 〜つつ（も）
@@ -22,6 +22,7 @@ uses:
 - '[[Japanese_Grammar_Index]]'
 sibling_of:
 - '[[Day_33_Chunking_Training]]'
+- '[[Day_35_Chunking_Training]]'
 related_to:
 - '[[Japanese_Learning_System]]'
 ---
@@ -29,9 +30,9 @@ related_to:
 
 > [!abstract] 單元定位與摘要
 > **核心目標**：因果風險預警、內心矛盾行為、克服困難貫徹到底與兩大出乎意料口語語塊。
-> **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_33_Chunking_Training|Day 33 @sibling_of]] | 後一天：None
+> **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_33_Chunking_Training|Day 33 @sibling_of]] | 後一天：[[Day_35_Chunking_Training|Day 35 @sibling_of]]
 
-> [!audio] 🎧 Day_34_Chunking_Immersion.mp3
+> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
 > ![[Day_34_Chunking_Immersion.mp3]]
 
 ---
