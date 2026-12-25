@@ -306,10 +306,10 @@ def parse_vocabulary_card(file_path: Path):
 
     in_dia = False
     for line in content.splitlines():
-        if line.startswith("## 第一部分"):
+        if line.startswith("## 第一部分") or line.startswith("## 一、"):
             in_dia = True
             continue
-        elif line.startswith("## 第二部分"):
+        elif line.startswith("## 第二部分") or line.startswith("## 二、"):
             in_dia = False
             
         if in_dia:
@@ -379,7 +379,7 @@ def update_vocabulary_note_markdown(file_path: Path):
     
     if day_num == 33:
         content = re.sub(r"(## 一、[^\n]*\n+)", rf"\1{vocab_callout}\n\n", content, count=1)
-    elif day_num == 34:
+    elif day_num == 34 or ("## 一、" in content and "## 第一部分" not in content):
         content = re.sub(r"(## 一、[^\n]*\n+)", rf"\1{dialogue_callout}\n\n", content, count=1)
         content = re.sub(r"(## 二、[^\n]*\n+)", rf"\1{vocab_callout}\n\n", content, count=1)
     else:
@@ -543,11 +543,11 @@ def apply_vocabulary_audio_links(note_path: Path, dia_json: Path, voc_json: Path
             continue
 
         # Standard Day (Part 1: Dialogue, Part 2: Vocabulary table)
-        if line.startswith("## 第一部分"):
+        if line.startswith("## 第一部分") or line.startswith("## 一、"):
             in_dia = True
             out.append(line)
             continue
-        elif line.startswith("## 第二部分"):
+        elif line.startswith("## 第二部分") or line.startswith("## 二、"):
             in_dia = False
             out.append(line)
             continue
