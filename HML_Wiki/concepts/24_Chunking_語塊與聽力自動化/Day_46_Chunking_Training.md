@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「正因如此格外深刻」、「就只因為單一疏失招致遺憾」、「面臨重要開端之際」與「熱烈響應期待與反饋」。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_45_Chunking_Training|Day 45 @sibling_of]] | 後一天：[[Day_47_Chunking_Training|Day 47 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_46_Chunking_Immersion.mp3
 > ![[Day_46_Chunking_Immersion.mp3]]
 
 ---

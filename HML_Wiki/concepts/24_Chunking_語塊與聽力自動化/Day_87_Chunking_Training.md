@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「主觀覺得剛發生不久或動作剛結束」、「刻意事前準備妥當的狀態」、「睽違一段時間後的再次體驗」以及「保持原本狀態不變」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_86_Chunking_Training|Day 86 @sibling_of]] | 後一天：[[Day_88_Chunking_Training|Day 88 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_87_Chunking_Immersion.mp3
 > ![[Day_87_Chunking_Immersion.mp3]]
 
 ---

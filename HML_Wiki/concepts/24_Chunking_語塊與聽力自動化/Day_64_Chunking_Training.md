@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：將 Day 59～Day 63 核心句型全面打散交錯，訓練大腦跨語法結構的瞬間辨析與直覺語音映射。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_63_Chunking_Training|Day 63 @sibling_of]] | 後一天：[[Day_65_Chunking_Training|Day 65 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_64_Chunking_Immersion.mp3
 > ![[Day_64_Chunking_Immersion.mp3]]
 
 ---

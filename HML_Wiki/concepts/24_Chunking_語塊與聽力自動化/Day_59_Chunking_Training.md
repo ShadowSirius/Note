@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「具體列舉典型範例」、「設定界限與唯有在此條件下」、「傾盡全力與竭盡所能」以及「由衷表達深切感恩與謝意」四大高頻口語及書面核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_58_Chunking_Training|Day 58 @sibling_of]] | 後一天：[[Day_60_Chunking_Training|Day 60 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_59_Chunking_Immersion.mp3
 > ![[Day_59_Chunking_Immersion.mp3]]
 
 ---

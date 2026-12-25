@@ -32,7 +32,7 @@ related_to:
 > **核心目標**：進入**週日複合混用與真實情境實戰**模式！將 Day 87～91 的高頻語塊串聯成雙重甚至三重複合句，模擬「雪國溫泉旅館入住」、「冬季鐵道轉乘應變」與「人氣老街排隊美食」三大真實旅日場景，鍛鍊長句語流中的瞬時語意組塊能力。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_92_Chunking_Training|Day 92 @sibling_of]] | 後一天：[[Day_94_Chunking_Training|Day 94 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_93_Chunking_Immersion.mp3
 > ![[Day_93_Chunking_Immersion.mp3]]
 
 ---

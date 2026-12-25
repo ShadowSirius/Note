@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握對待態度與事物對照、商務旅行關聯諮詢、立場價值評價與「偏偏碰上／不限於此」兩大限定語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_39_Chunking_Training|Day 39 @sibling_of]] | 後一天：[[Day_41_Chunking_Training|Day 41 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_40_Chunking_Immersion.mp3
 > ![[Day_40_Chunking_Immersion.mp3]]
 
 ---

@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「動作完成後放著不管的持續狀態」、「結果與預期完全相反或落差極大」、「根據線索做出的高度確信推斷」以及「若不注意恐怕會釀成的不良後果」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_88_Chunking_Training|Day 88 @sibling_of]] | 後一天：[[Day_90_Chunking_Training|Day 90 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_89_Chunking_Immersion.mp3
 > ![[Day_89_Chunking_Immersion.mp3]]
 
 ---

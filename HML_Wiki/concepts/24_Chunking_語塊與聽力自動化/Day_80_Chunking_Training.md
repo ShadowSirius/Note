@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「平時刻意留心做到某事」、「剛出爐或剛完成的新鮮狀態」、「就算承認該條件也依然……」以及「下定決心做給自己或對方看」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_79_Chunking_Training|Day 79 @sibling_of]] | 後一天：[[Day_81_Chunking_Training|Day 81 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_80_Chunking_Immersion.mp3
 > ![[Day_80_Chunking_Immersion.mp3]]
 
 ---

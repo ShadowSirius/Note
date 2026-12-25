@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「承認前項事實但提出轉折」、「雖然完成了前項卻不如預期」、「熟知某人性格而有把握推斷」以及「情感或狀態強烈到難以按捺」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_72_Chunking_Training|Day 72 @sibling_of]] | 後一天：[[Day_74_Chunking_Training|Day 74 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_73_Chunking_Immersion.mp3
 > ![[Day_73_Chunking_Immersion.mp3]]
 
 ---

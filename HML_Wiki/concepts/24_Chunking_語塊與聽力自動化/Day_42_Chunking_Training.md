@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握極端反差與無暇顧及、時間間隔與重複規律、狀態擱置未善後，以及日常高頻回想確認終助詞。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_41_Chunking_Training|Day 41 @sibling_of]] | 後一天：[[Day_43_Chunking_Training|Day 43 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_42_Chunking_Immersion.mp3
 > ![[Day_42_Chunking_Immersion.mp3]]
 
 ---

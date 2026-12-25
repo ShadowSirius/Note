@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「省去食材或形式／拋開不談」、「橫跨長時間與廣闊空間」、「與預期相反或違反規範」與「重大行動前之預先籌備」。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_48_Chunking_Training|Day 48 @sibling_of]] | 後一天：[[Day_50_Chunking_Training|Day 50 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_49_Chunking_Immersion.mp3
 > ![[Day_49_Chunking_Immersion.mp3]]
 
 ---

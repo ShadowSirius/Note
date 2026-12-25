@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「做主要動作時順手兼辦另一件事（〜ついでに）」、「以某事替代或交換（〜代わりに）」、「每次遇到就伴隨相同結果（〜たびに）」以及「趁著狀態尚未改變前趕快行動（〜うちに）」四大極高頻日常與旅行核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_96_Chunking_Training|Day 96 @sibling_of]] | 後一天：[[Day_98_Chunking_Training|Day 98 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_97_Chunking_Immersion.mp3
 > ![[Day_97_Chunking_Immersion.mp3]]
 
 ---

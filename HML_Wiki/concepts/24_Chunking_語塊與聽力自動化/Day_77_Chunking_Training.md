@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「自從某動作後狀態持續至今」、「總是只顧著做單一動作」、「雖說如此但實際規模或情況有所落差」以及「大可不必如此擔憂或費心」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_76_Chunking_Training|Day 76 @sibling_of]] | 後一天：[[Day_78_Chunking_Training|Day 78 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_77_Chunking_Immersion.mp3
 > ![[Day_77_Chunking_Immersion.mp3]]
 
 ---

@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：圍繞核心話題、因應預算條件、不拘對象規範與兩大讚賞感嘆語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_34_Chunking_Training|Day 34 @sibling_of]] | 後一天：[[Day_36_Chunking_Training|Day 36 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_35_Chunking_Immersion.mp3
 > ![[Day_35_Chunking_Immersion.mp3]]
 
 ---

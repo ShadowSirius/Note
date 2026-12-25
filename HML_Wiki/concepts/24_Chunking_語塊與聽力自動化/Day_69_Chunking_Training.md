@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「論及特定領域無人能出其右」、「就算嘗試也徒勞無功」、「受到觸動而情不自禁」以及「客觀估計約略落點」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_68_Chunking_Training|Day 68 @sibling_of]] | 後一天：[[Day_70_Chunking_Training|Day 70 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_69_Chunking_Immersion.mp3
 > ![[Day_69_Chunking_Immersion.mp3]]
 
 ---

@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：徹底區分日語中最易混淆的四組核心決策與變化語塊：「自己主觀決定（ことにする）」、「外在安排或規定（ことになる／ことになっている）」、「刻意提醒自己做到（ようにする）」以及「隨時間自然發生的能力或習慣轉變（ようになる）」。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_93_Chunking_Training|Day 93 @sibling_of]] | 後一天：[[Day_95_Chunking_Training|Day 95 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_94_Chunking_Immersion.mp3
 > ![[Day_94_Chunking_Immersion.mp3]]
 
 ---

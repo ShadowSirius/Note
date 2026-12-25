@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「正面感謝與負面歸咎的因果語塊（おかげで／せいで）」、「轉述外界消息的傳聞語塊（〜そうだ）」、「帶有客觀依據或典型風格的推斷（〜らしい）」以及「口語中極高頻的直覺印象與體質傾向（〜っぽい）」四大日常與旅日核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_94_Chunking_Training|Day 94 @sibling_of]] | 後一天：[[Day_96_Chunking_Training|Day 96 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_95_Chunking_Immersion.mp3
 > ![[Day_95_Chunking_Immersion.mp3]]
 
 ---

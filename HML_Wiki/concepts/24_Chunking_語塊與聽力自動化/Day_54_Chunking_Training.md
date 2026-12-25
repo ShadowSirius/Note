@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「立足單一角度評判全局」、「一到了特定特殊時段的顯著躍升」、「前置必要條件若不滿足則無法開展」與「讚嘆無以復加／束手無從為力」。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_53_Chunking_Training|Day 53 @sibling_of]] | 後一天：[[Day_55_Chunking_Training|Day 55 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_54_Chunking_Immersion.mp3
 > ![[Day_54_Chunking_Immersion.mp3]]
 
 ---

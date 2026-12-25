@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「從外在跡象或特定立場推斷」、「既然已成定局便理應承擔」、「打破刻板印象的未必盡然」以及「歷經漫長折騰與思索後的最終結果」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_66_Chunking_Training|Day 66 @sibling_of]] | 後一天：[[Day_68_Chunking_Training|Day 68 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_67_Chunking_Immersion.mp3
 > ![[Day_67_Chunking_Immersion.mp3]]
 
 ---

@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「自從某件大事發生後便一直持續的轉變」、「給對方中肯實用的忠告建議」、「相比更糟情況後的慶幸安慰」以及「內心殷切盼望能實現的願望」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_80_Chunking_Training|Day 80 @sibling_of]] | 後一天：[[Day_82_Chunking_Training|Day 82 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_81_Chunking_Immersion.mp3
 > ![[Day_81_Chunking_Immersion.mp3]]
 
 ---

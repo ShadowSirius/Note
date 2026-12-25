@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：跨句型多層次複合實戰，串聯新幹線綠色窗口劃位、老字號割烹壽司點餐與古都老街神社參拜三大核心自由行情境。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_50_Chunking_Training|Day 50 @sibling_of]] | 後一天：[[Day_52_Chunking_Training|Day 52 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_51_Chunking_Immersion.mp3
 > ![[Day_51_Chunking_Immersion.mp3]]
 
 ---

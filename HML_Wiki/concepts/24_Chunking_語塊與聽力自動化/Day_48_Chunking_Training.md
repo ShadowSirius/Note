@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「單從一處細節窺見全貌」、「無論何種選擇均成立」、「本質常理感慨／不該做某事」與「口語親近吐槽反差」。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_47_Chunking_Training|Day 47 @sibling_of]] | 後一天：[[Day_49_Chunking_Training|Day 49 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_48_Chunking_Immersion.mp3
 > ![[Day_48_Chunking_Immersion.mp3]]
 
 ---

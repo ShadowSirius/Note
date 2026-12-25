@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「剛一完成動作就瞬間發生變化」、「心裡明白卻仍忍不住的內心拉扯」、「口語中百分之百篤定的直覺斷言」以及「條件受限下退而求其次的底線願望」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_73_Chunking_Training|Day 73 @sibling_of]] | 後一天：[[Day_75_Chunking_Training|Day 75 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_74_Chunking_Immersion.mp3
 > ![[Day_74_Chunking_Immersion.mp3]]
 
 ---

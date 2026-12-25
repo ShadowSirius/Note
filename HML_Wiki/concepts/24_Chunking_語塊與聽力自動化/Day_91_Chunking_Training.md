@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「無論哪種選擇都成立」、「光從某個小細節就能推斷整體」、「口語中斬釘截鐵的絕對不可能」以及「向自己或同伴確認記憶中的細節」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_90_Chunking_Training|Day 90 @sibling_of]] | 後一天：[[Day_92_Chunking_Training|Day 92 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_91_Chunking_Immersion.mp3
 > ![[Day_91_Chunking_Immersion.mp3]]
 
 ---

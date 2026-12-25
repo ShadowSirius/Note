@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「一……立刻／全憑條件取決」、「不能因為……就理所當然」、「持續逐步動態演變」與「情感難以言喻／難以取代」。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_44_Chunking_Training|Day 44 @sibling_of]] | 後一天：[[Day_46_Chunking_Training|Day 46 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_45_Chunking_Immersion.mp3
 > ![[Day_45_Chunking_Immersion.mp3]]
 
 ---

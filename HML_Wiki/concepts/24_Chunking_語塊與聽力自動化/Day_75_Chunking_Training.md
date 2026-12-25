@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「容易陷入某種慣常傾向」、「稍微出現某種輕微徵兆」、「雙重否定的委婉肯定」以及「全憑特定條件而定」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_74_Chunking_Training|Day 74 @sibling_of]] | 後一天：[[Day_76_Chunking_Training|Day 76 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_75_Chunking_Immersion.mp3
 > ![[Day_75_Chunking_Immersion.mp3]]
 
 ---

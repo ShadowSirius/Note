@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「不分條件對象全面適用」、「相較於該標準顯得出乎意料」、「與其說是甲不如說是乙之精準微調」以及「唯有用心體驗或正因如此方能領會」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_67_Chunking_Training|Day 67 @sibling_of]] | 後一天：[[Day_69_Chunking_Training|Day 69 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_68_Chunking_Immersion.mp3
 > ![[Day_68_Chunking_Immersion.mp3]]
 
 ---

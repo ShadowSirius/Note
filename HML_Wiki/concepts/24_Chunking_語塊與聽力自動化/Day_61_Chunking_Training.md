@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「以首要代表性事物為首廣泛列舉」、「透過某種媒介或貫穿整個時間跨度」、「嚴謹遵循方針準則與法規依據」以及「給予高度正面肯定之值得稱道」四大高頻核心口語與旅遊商務語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_60_Chunking_Training|Day 60 @sibling_of]] | 後一天：[[Day_62_Chunking_Training|Day 62 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_61_Chunking_Immersion.mp3
 > ![[Day_61_Chunking_Immersion.mp3]]
 
 ---

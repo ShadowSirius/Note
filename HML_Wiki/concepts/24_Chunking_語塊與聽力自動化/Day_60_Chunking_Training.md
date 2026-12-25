@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「以特定基礎或素材為依據」、「靈活順應需求與氣候彈性調整」、「明確表達身分與職責定位」以及「對他人的非凡奉獻打從心底由衷欽佩」四大高頻口語與商務核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_59_Chunking_Training|Day 59 @sibling_of]] | 後一天：[[Day_61_Chunking_Training|Day 61 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_60_Chunking_Immersion.mp3
 > ![[Day_60_Chunking_Immersion.mp3]]
 
 ---

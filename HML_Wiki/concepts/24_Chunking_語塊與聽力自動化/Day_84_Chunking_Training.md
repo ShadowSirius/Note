@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「經歷某事後才初次真正領悟」、「把外界紛擾或擔憂置之度外」、「圍繞著特定事物或名勝的歷史軼事」以及「因突發狀況而被迫不得不採取行動」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_83_Chunking_Training|Day 83 @sibling_of]] | 後一天：[[Day_85_Chunking_Training|Day 85 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_84_Chunking_Immersion.mp3
 > ![[Day_84_Chunking_Immersion.mp3]]
 
 ---

@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「聽完理由後的恍然大悟與斷然否定」、「依據客觀時刻或規則的合理預期」、「抑制不住的強烈感受或渴望」以及「因眼前狀況而完全沒心情或沒時間顧及某事」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_89_Chunking_Training|Day 89 @sibling_of]] | 後一天：[[Day_91_Chunking_Training|Day 91 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_90_Chunking_Immersion.mp3
 > ![[Day_90_Chunking_Immersion.mp3]]
 
 ---

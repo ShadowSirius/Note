@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：將 Day 31～Day 35 核心句型全面打散交錯，訓練大腦跨語法結構的瞬間切換與直覺語音映射。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_35_Chunking_Training|Day 35 @sibling_of]] | 後一天：[[Day_37_Chunking_Training|Day 37 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_36_Chunking_Immersion.mp3
 > ![[Day_36_Chunking_Immersion.mp3]]
 
 ---

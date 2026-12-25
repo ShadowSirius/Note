@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「轉瞬突變出乎意料」、「退一步讓步假設」、「立足於特定視角／狀況判斷」與「兼顧雙重行動目的」。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_46_Chunking_Training|Day 46 @sibling_of]] | 後一天：[[Day_48_Chunking_Training|Day 48 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_47_Chunking_Immersion.mp3
 > ![[Day_47_Chunking_Immersion.mp3]]
 
 ---

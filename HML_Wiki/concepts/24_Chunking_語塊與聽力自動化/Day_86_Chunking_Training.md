@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：將 Day 80～Day 84 所學核心句型進行多層次複合串聯，實戰演練「冬日滑雪溫泉、古街麵包老舖、博物館歷史導覽」三大高頻冬日自由行情境。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_85_Chunking_Training|Day 85 @sibling_of]] | 後一天：[[Day_87_Chunking_Training|Day 87 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_86_Chunking_Immersion.mp3
 > ![[Day_86_Chunking_Immersion.mp3]]
 
 ---

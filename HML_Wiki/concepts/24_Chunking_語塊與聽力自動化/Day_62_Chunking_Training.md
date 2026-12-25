@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「影響力超越侷限擴及更廣領域」、「多重優勢相互輝映產生相乘效應」、「緊密結合真實情境現況」以及「基於充足事實之堅定確信推斷」四大高頻核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_61_Chunking_Training|Day 61 @sibling_of]] | 後一天：[[Day_63_Chunking_Training|Day 63 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_62_Chunking_Immersion.mp3
 > ![[Day_62_Chunking_Immersion.mp3]]
 
 ---

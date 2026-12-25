@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「以說話者為基準的空間移動與時間推移（ていく／てくる）」、「對決定感到慶幸的滿足語塊（てよかった）」、「舉出極端事例強調程度（〜すら）」以及「冷靜釐清並不能直接畫上等號（〜ことにはならない）」四大高頻口語與思考語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_95_Chunking_Training|Day 95 @sibling_of]] | 後一天：[[Day_97_Chunking_Training|Day 97 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_96_Chunking_Immersion.mp3
 > ![[Day_96_Chunking_Immersion.mp3]]
 
 ---

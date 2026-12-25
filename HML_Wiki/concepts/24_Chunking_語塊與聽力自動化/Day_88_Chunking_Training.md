@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「只需如此便能解決問題」、「委婉希望對方協助某事」、「情況單向持續演變」以及「日常口語的直覺推測與比喻」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_87_Chunking_Training|Day 87 @sibling_of]] | 後一天：[[Day_89_Chunking_Training|Day 89 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_88_Chunking_Immersion.mp3
 > ![[Day_88_Chunking_Immersion.mp3]]
 
 ---

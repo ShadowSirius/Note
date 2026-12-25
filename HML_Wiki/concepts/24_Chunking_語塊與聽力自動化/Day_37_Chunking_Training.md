@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：跨句型三段式複合長句特訓，融合新幹線交通轉乘、日式溫泉旅館泊宿與週末排隊美食的真實對話。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_36_Chunking_Training|Day 36 @sibling_of]] | 後一天：[[Day_38_Chunking_Training|Day 38 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_37_Chunking_Immersion.mp3
 > ![[Day_37_Chunking_Immersion.mp3]]
 
 ---

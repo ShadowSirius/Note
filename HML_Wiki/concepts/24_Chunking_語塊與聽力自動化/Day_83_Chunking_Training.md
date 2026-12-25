@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「在對方忙碌或特定時刻打擾致謝」、「必須先完成甲才能進行乙之先決條件」、「前項固然出色但後項更勝一籌」以及「從頭到尾滿載特定元素」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_82_Chunking_Training|Day 82 @sibling_of]] | 後一天：[[Day_84_Chunking_Training|Day 84 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_83_Chunking_Immersion.mp3
 > ![[Day_83_Chunking_Immersion.mp3]]
 
 ---

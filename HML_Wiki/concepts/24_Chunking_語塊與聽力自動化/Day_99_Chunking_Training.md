@@ -32,7 +32,7 @@ related_to:
 > **核心目標**：進入**週六交錯盲測總複習**模式！完全打散 Day 94～Day 98 的 20 個核心語塊，透過全新生活與旅日情境句進行隨機切換盲聽，訓練大腦在 1 秒內精準辨識句尾錨點與真實語意。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_98_Chunking_Training|Day 98 @sibling_of]] | 後一天：None
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_99_Chunking_Immersion.mp3
 > ![[Day_99_Chunking_Immersion.mp3]]
 
 ---

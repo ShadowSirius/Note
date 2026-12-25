@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：將 Day 73～Day 77 所學核心句型進行多層次複合串聯，實戰演練「夜景纜車展望台、町屋和菓子咖啡廳、深夜屋台與返程採買」三大高頻自由行情境。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_78_Chunking_Training|Day 78 @sibling_of]] | 後一天：[[Day_80_Chunking_Training|Day 80 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_79_Chunking_Immersion.mp3
 > ![[Day_79_Chunking_Immersion.mp3]]
 
 ---

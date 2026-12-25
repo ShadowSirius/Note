@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「正準備動手做或拒絕去做」、「刻意養成的個人生活與旅遊習慣」、「口語中溫和解釋原因的委婉託辭」以及「就因為一時某個小失誤而導致遺憾」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_75_Chunking_Training|Day 75 @sibling_of]] | 後一天：[[Day_77_Chunking_Training|Day 77 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_76_Chunking_Immersion.mp3
 > ![[Day_76_Chunking_Immersion.mp3]]
 
 ---

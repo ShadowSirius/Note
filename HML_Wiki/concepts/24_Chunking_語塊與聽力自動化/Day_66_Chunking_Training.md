@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「先將次要問題暫且擱置、聚焦重點」、「依循指示或隨變化同步推移」、「每逢特定契機便觸景生情」以及「數量多到沒完沒了或無法窮盡」四大高頻口語與旅遊實用核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_65_Chunking_Training|Day 65 @sibling_of]] | 後一天：[[Day_67_Chunking_Training|Day 67 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_66_Chunking_Immersion.mp3
 > ![[Day_66_Chunking_Immersion.mp3]]
 
 ---

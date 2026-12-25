@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「好上加好／雪上加霜之條件疊加」、「傾注心意與情意傳遞」、「至深感慨與讚嘆」、以及「客觀評述具有令人動容／震撼之處」。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_52_Chunking_Training|Day 52 @sibling_of]] | 後一天：[[Day_54_Chunking_Training|Day 54 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_53_Chunking_Immersion.mp3
 > ![[Day_53_Chunking_Immersion.mp3]]
 
 ---

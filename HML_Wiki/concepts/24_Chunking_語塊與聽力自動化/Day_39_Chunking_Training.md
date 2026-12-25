@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：精熟管道媒介與跨期貫穿、代表性事物列舉、連帶變動關聯與兩大日常人情應答語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_38_Chunking_Training|Day 38 @sibling_of]] | 後一天：[[Day_40_Chunking_Training|Day 40 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_39_Chunking_Immersion.mp3
 > ![[Day_39_Chunking_Immersion.mp3]]
 
 ---

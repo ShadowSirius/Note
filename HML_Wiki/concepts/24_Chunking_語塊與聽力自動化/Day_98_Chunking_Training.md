@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「完全依照指示或預期（〜通りに）」、「把握某段空檔完成動作（〜間に）」、「才剛以為……緊接著就發生變化（〜かと思うと）」以及「誇飾形容程度極致與遞進對比（〜ほど）」四大日常與旅日核心語塊。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_97_Chunking_Training|Day 97 @sibling_of]] | 後一天：[[Day_99_Chunking_Training|Day 99 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_98_Chunking_Immersion.mp3
 > ![[Day_98_Chunking_Immersion.mp3]]
 
 ---

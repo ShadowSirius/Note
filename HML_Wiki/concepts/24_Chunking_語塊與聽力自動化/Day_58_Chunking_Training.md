@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：跨句型多層次複合實戰，串聯關空特急 Haruka 劃位乘車、老字號溫泉旅館一泊二食懷石款待，與古都秋季夜楓特別點燈參拜三大核心自由行情境。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_57_Chunking_Training|Day 57 @sibling_of]] | 後一天：[[Day_59_Chunking_Training|Day 59 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_58_Chunking_Immersion.mp3
 > ![[Day_58_Chunking_Immersion.mp3]]
 
 ---

@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「正式場域／領域定位」、「重大行動面臨之際」、「不單如此甚至更加的程度遞進」與「由衷湧現、無法抑制的心理情感」。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_51_Chunking_Training|Day 51 @sibling_of]] | 後一天：[[Day_53_Chunking_Training|Day 53 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_52_Chunking_Immersion.mp3
 > ![[Day_52_Chunking_Immersion.mp3]]
 
 ---

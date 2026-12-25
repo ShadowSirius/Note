@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：將 Day 66～Day 70 所學核心句型進行多層次複合串聯，實戰演練「在地市場早市覓食、傳統酒造見學試飲、山間鐵道紅葉巡禮」三大深度自由行情境。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_71_Chunking_Training|Day 71 @sibling_of]] | 後一天：[[Day_73_Chunking_Training|Day 73 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_72_Chunking_Immersion.mp3
 > ![[Day_72_Chunking_Immersion.mp3]]
 
 ---

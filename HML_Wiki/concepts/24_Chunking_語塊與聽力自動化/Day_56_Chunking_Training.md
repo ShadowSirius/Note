@@ -31,7 +31,7 @@ related_to:
 > **核心目標**：掌握「以特定事件為首陸續展開一連串行動」、「斷定事物背後的根本原因」、「出於某特定層面或制度考量」與「斷然決絕之強烈口語決心」。
 > **導覽連結**：[[Chunking_Training_Index|返回語塊訓練索引 @child_of]] | 前一天：[[Day_55_Chunking_Training|Day 55 @sibling_of]] | 後一天：[[Day_57_Chunking_Training|Day 57 @sibling_of]]
 
-> [!audio] 🎧 本日磨耳朵・影子跟讀沉浸音軌 (Nanami 語音・連續朗讀與間隔操練)
+> [!audio] 🎧 Day_56_Chunking_Immersion.mp3
 > ![[Day_56_Chunking_Immersion.mp3]]
 
 ---
