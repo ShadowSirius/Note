@@ -3,7 +3,6 @@
 ## Script
 - `generate_chunking_audio.py` — Generates MP3 immersion audio and sidecar `.json` timeline files (`{text, start, end}`) via `edge-tts` and `ffprobe`/`ffmpeg`.
 - For Chunking (`24_Chunking_語塊與聽力自動化`), it also wraps matching sentences with `[sentence](#audio-time=MM:SS)` links (idempotent) for the **Audio Timestamp Player** Obsidian plugin.
-- Keep `.obsidian/scripts/generate_chunking_audio.py` and `HML_Wiki/.obsidian/scripts/generate_chunking_audio.py` in sync.
 
 ## Requirements
 - Python venv with `edge-tts`: `/home/siriush/Code/py_venv/.venv/bin/python`
