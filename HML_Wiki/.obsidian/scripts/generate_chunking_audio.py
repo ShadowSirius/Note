@@ -7,6 +7,7 @@ Directly reads Japanese sentences/words without unnecessary titles, section name
 
 import os
 import re
+import json
 import sys
 import shutil
 import asyncio
@@ -24,6 +25,7 @@ if sys.platform == "win32":
         pass
 
 VOICE_DEFAULT = "ja-JP-NanamiNeural"
+ENCODE_ARGS = ["-q:a", "8", "-ac", "1", "-ar", "16000"]  # VBR q8, 16 kHz mono (smallest acceptable)
 
 def clean_japanese_text(raw_text: str) -> str:
     """Clean markdown/html tags, ruby tags, and Chinese explanations from Japanese sentences for Chunking cards."""
@@ -98,6 +100,11 @@ async def generate_speech_clip(text: str, output_path: Path, voice: str, sem: as
                 raise
             await asyncio.sleep(1.0 * (attempt + 1))
 
+def clip_duration(path: Path) -> float:
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                          "-of", "csv=p=0", str(path)], capture_output=True, text=True, check=True)
+    return float(out.stdout.strip())
+
 async def synthesize_track(playlist_spec, output_mp3, cache_dir, voice=VOICE_DEFAULT):
     """Synthesize audio track from a list of (text, pause_after_seconds) tuples directly."""
     if not playlist_spec:
@@ -128,10 +135,17 @@ async def synthesize_track(playlist_spec, output_mp3, cache_dir, voice=VOICE_DEF
         "ffmpeg", "-y", "-loglevel", "error",
         "-f", "concat", "-safe", "0",
         "-i", str(concat_list),
-        "-c:a", "libmp3lame", "-b:a", "48k", "-ac", "1", "-ar", "24000",
+        "-c:a", "libmp3lame", *ENCODE_ARGS,
         str(output_mp3)
     ]
     subprocess.run(cmd, check=True)
+    # Sidecar timeline: sentence text -> start/end seconds (for click-to-play)
+    timeline, t = [], 0.0
+    for (text, pause_after), (_, clip) in zip(playlist_spec, speech_tasks):
+        dur = clip_duration(clip)
+        timeline.append({"text": text, "start": round(t, 2), "end": round(t + dur, 2)})
+        t += dur + pause_after
+    output_mp3.with_suffix(".json").write_text(json.dumps(timeline, ensure_ascii=False, indent=1), encoding="utf-8")
     shutil.rmtree(cache_dir, ignore_errors=True)
 
 def extract_table_rows(table_markdown: str):
@@ -155,7 +169,7 @@ def extract_table_rows(table_markdown: str):
 
 def parse_chunking_card(filepath: Path) -> dict:
     """Parse a chunking daily markdown file into structured audio sections."""
-    content = filepath.read_text(encoding="utf-8")
+    content = strip_audio_links(filepath.read_text(encoding="utf-8"))
     
     title_match = re.search(r"^title:\s*['\"]?(?:Day\s*(\d+)[:：]\s*)?(.*?)['\"]?$", content, re.MULTILINE)
     day_num = int(title_match.group(1)) if title_match and title_match.group(1) else 1
@@ -226,7 +240,7 @@ async def build_chunking_track(data: dict, output_mp3: Path, cache_dir: Path, vo
 
 def parse_vocabulary_card(file_path: Path):
     """Parse Daily Vocabulary markdown into dialogue and vocabulary lists."""
-    content = file_path.read_text("utf-8")
+    content = strip_audio_links(file_path.read_text("utf-8"))
     m = re.search(r"Day(\d+)_", file_path.name)
     day_num = int(m.group(1)) if m else 1
     
@@ -357,11 +371,11 @@ def update_vocabulary_note_markdown(file_path: Path):
     vocab_mp3 = f"Day_{day_num:02d}_Vocabulary_Immersion.mp3"
     dialogue_mp3 = f"Day_{day_num:02d}_Dialogue_Immersion.mp3"
     
-    vocab_callout = f"> [!audio] 🎧 {vocab_mp3}\n> ![[{vocab_mp3}]]"
-    dialogue_callout = f"> [!audio] 🎧 {dialogue_mp3}\n> ![[{dialogue_mp3}]]"
+    vocab_callout = f"> [!audio] 🎧 {vocab_mp3}\n> ![[{vocab_mp3}]] %%audio-id: voc%%"
+    dialogue_callout = f"> [!audio] 🎧 {dialogue_mp3}\n> ![[{dialogue_mp3}]] %%audio-id: dia%%"
     
-    content = re.sub(r">\s*\[!audio\][^\n]*\n>\s*!\[\[[^\]]+\]\]\n*", "", content)
-    content = re.sub(r"!\[\[Day_\d+_(?:Vocabulary|Dialogue)_Immersion\.mp3\]\]\n*", "", content)
+    content = re.sub(r">\s*\[!audio\][^\n]*\n>\s*!\[\[[^\]]+\]\][^\n]*\n*", "", content)
+    content = re.sub(r"!\[\[Day_\d+_(?:Vocabulary|Dialogue)_Immersion\.mp3\]\][^\n]*\n*", "", content)
     
     if day_num == 33:
         content = re.sub(r"(## 一、[^\n]*\n+)", rf"\1{vocab_callout}\n\n", content, count=1)
@@ -373,6 +387,194 @@ def update_vocabulary_note_markdown(file_path: Path):
         content = re.sub(r"(## 第二部分[^\n]*\n+)", rf"\1{vocab_callout}\n\n", content, count=1)
         
     file_path.write_text(content, encoding="utf-8")
+
+def fmt_ts(sec: float) -> str:
+    s = int(sec)
+    return f"{s // 60:02d}:{s % 60:02d}"
+
+_AUDIO_LINK_RE = re.compile(r"\[([^\[\]]+)\]\(#audio-time=[^)]+\)")
+
+def strip_audio_links(text: str) -> str:
+    return _AUDIO_LINK_RE.sub(r"\1", text)
+
+def apply_chunking_audio_links(note_path: Path, json_path: Path):
+    """Wrap chunking sentences with #audio-time=MM:SS links using sidecar timeline JSON (idempotent)."""
+    if not json_path.exists():
+        return
+    timeline = json.loads(json_path.read_text(encoding="utf-8"))
+    ts_map = {}
+    for item in timeline:
+        ts_map.setdefault(item["text"], []).append(item["start"])
+
+    def pop_ts(raw_seg: str):
+        key = clean_japanese_text(raw_seg)
+        if key in ts_map and ts_map[key]:
+            return ts_map[key].pop(0)
+        return None
+
+    def wrap(raw_seg: str) -> str:
+        t = pop_ts(raw_seg)
+        if t is None:
+            return raw_seg
+        m = re.match(r"^(.*?)(\s*（[^）]*）\s*)$", raw_seg)
+        if m:
+            return f"[{m.group(1).strip()}](#audio-time={fmt_ts(t)}){m.group(2)}"
+        return f"[{raw_seg.strip()}](#audio-time={fmt_ts(t)})"
+
+    content = note_path.read_text(encoding="utf-8")
+    out = []
+    for line in strip_audio_links(content).splitlines():
+        m_pat = re.match(r"^(\s*\d+\.\s*\[[^\]]+\]\s*)(.+)$", line)
+        if m_pat:
+            out.append(m_pat.group(1) + wrap(m_pat.group(2)))
+            continue
+        m_base = re.match(r"^(\*\s*\*\*Base Sentence\*\*：)(.+)$", line)
+        if m_base:
+            out.append(m_base.group(1) + wrap(m_base.group(2)))
+            continue
+        if line.strip().startswith("|") and not re.match(r"^\|\s*:?-+", line.strip()):
+            parts = line.split("|")
+            if len(parts) >= 5 and parts[1].strip() not in ("提示語塊 (Prompt)", "原始語塊 (Original)"):
+                for idx in (1, 2):
+                    parts[idx] = f" {wrap(parts[idx].strip())} "
+                out.append("|".join(parts))
+                continue
+        out.append(line)
+
+    new_content = "\n".join(out) + ("\n" if content.endswith("\n") else "")
+    if new_content != content:
+        note_path.write_text(new_content, encoding="utf-8")
+
+def _load_ts_map(json_path: Path) -> dict:
+    ts_map = {}
+    if json_path and json_path.exists():
+        for item in json.loads(json_path.read_text(encoding="utf-8")):
+            ts_map.setdefault(item["text"], []).append(item["start"])
+    return ts_map
+
+def _pop_ts(ts_map: dict, key: str):
+    if key and key in ts_map and ts_map[key]:
+        return ts_map[key].pop(0)
+    return None
+
+def apply_vocabulary_audio_links(note_path: Path, dia_json: Path, voc_json: Path):
+    """Wrap vocabulary dialogue lines, words, and chunk expressions with #audio-time links (idempotent)."""
+    m = re.search(r"Day(\d+)_", note_path.name)
+    if not m:
+        return
+    day_num = int(m.group(1))
+    dia_map = _load_ts_map(dia_json)
+    voc_map = _load_ts_map(voc_json)
+    if not dia_map and not voc_map:
+        return
+
+    def link(text: str, sec: float, audio_id: str) -> str:
+        return f"[{text}](#audio-time={fmt_ts(sec)}&audio={audio_id})"
+
+    def wrap_bold_or_text(cell: str, ts_map: dict, audio_id: str) -> str:
+        mb = re.search(r"\*\*(.*?)\*\*", cell)
+        if mb:
+            inner = mb.group(1)
+            sec = _pop_ts(ts_map, clean_vocab_line(inner))
+            if sec is None:
+                return cell
+            return cell[:mb.start(1)] + link(inner, sec, audio_id) + cell[mb.end(1):]
+        sec = _pop_ts(ts_map, clean_vocab_line(cell))
+        return link(cell, sec, audio_id) if sec is not None else cell
+
+    content = note_path.read_text(encoding="utf-8")
+    out = []
+    in_dia = False
+    for line in strip_audio_links(content).splitlines():
+        if day_num == 33:
+            if "解答：" in line or "解答:" in line:
+                sep = "解答：" if "解答：" in line else "解答:"
+                head, tail = line.split(sep, 1)
+                sec = _pop_ts(voc_map, clean_vocab_line(tail))
+                out.append(f"{head}{sep}{link(tail.strip(), sec, 'voc')}" if sec is not None else line)
+                continue
+            m_diff = re.match(r"^(\s*\*\s*\*\*)(.*?)(\*\*(?:[（\(].*?[）\)])?[:：]\s*)(.*)$", line)
+            if m_diff and clean_vocab_line(m_diff.group(2)) != "解答":
+                w_raw, ex_raw = m_diff.group(2), m_diff.group(4)
+                ws = _pop_ts(voc_map, clean_vocab_line(w_raw))
+                es = _pop_ts(voc_map, clean_vocab_line(ex_raw))
+                w_out = link(w_raw, ws, "voc") if ws is not None else w_raw
+                e_out = link(ex_raw.strip(), es, "voc") if es is not None else ex_raw
+                out.append(f"{m_diff.group(1)}{w_out}{m_diff.group(3)}{e_out}")
+                continue
+            if line.strip().startswith("* ") and not line.strip().startswith("* **"):
+                ex_clean = clean_vocab_line(line)
+                if ex_clean and re.search(r"[\u3040-\u30ff]", ex_clean) and len(ex_clean) > 10:
+                    sec = _pop_ts(voc_map, ex_clean)
+                    if sec is not None:
+                        p = line.index("* ") + 2
+                        out.append(line[:p] + link(line[p:].strip(), sec, "voc"))
+                        continue
+            out.append(line)
+            continue
+
+        if day_num == 34:
+            if line.startswith("## 一、"):
+                in_dia = True
+                out.append(line)
+                continue
+            elif line.startswith("## 二、"):
+                in_dia = False
+                out.append(line)
+                continue
+            if in_dia:
+                sec = _pop_ts(dia_map, clean_dialogue_line(line))
+                if sec is not None:
+                    mp = re.match(r"^(\s*(?:[>*\s]*)?\*?\*?[^\s:：]{1,15}(?:（[^）]+）|\([^)]+\))?\*?\*?[:：]\s*)(.+)$", line)
+                    if mp:
+                        out.append(mp.group(1) + link(mp.group(2).strip(), sec, "dia"))
+                        continue
+            else:
+                mv = re.match(r"^(\s*\d+\.\s*\*\*)(.*?)(\*\*(?:[（\(].*?[）\)])?[:：]\s*)(.*?)(?P<zh>[（\(][^）\)]*[\u4e00-\u9fff]+.*|$)", line)
+                if mv:
+                    w_raw, c_raw = mv.group(2), mv.group(4)
+                    ws = _pop_ts(voc_map, clean_vocab_line(w_raw))
+                    cs = _pop_ts(voc_map, clean_vocab_line(c_raw))
+                    w_out = link(w_raw, ws, "voc") if ws is not None else w_raw
+                    c_out = link(c_raw.strip(), cs, "voc") if cs is not None else c_raw
+                    out.append(f"{mv.group(1)}{w_out}{mv.group(3)}{c_out}{mv.group('zh')}")
+                    continue
+            out.append(line)
+            continue
+
+        # Standard Day (Part 1: Dialogue, Part 2: Vocabulary table)
+        if line.startswith("## 第一部分"):
+            in_dia = True
+            out.append(line)
+            continue
+        elif line.startswith("## 第二部分"):
+            in_dia = False
+            out.append(line)
+            continue
+
+        if in_dia:
+            cl = clean_dialogue_line(line)
+            if cl and re.search(r"[\u3040-\u30ff]", cl):
+                sec = _pop_ts(dia_map, cl)
+                if sec is not None:
+                    mp = re.match(r"^(\s*(?:[>*\s]*)?\*?\*?[^\s:：]{1,15}(?:（[^）]+）|\([^)]+\))?\*?\*?[:：]\s*)(.+)$", line)
+                    if mp:
+                        out.append(mp.group(1) + link(mp.group(2).strip(), sec, "dia"))
+                        continue
+            out.append(line)
+        else:
+            if line.startswith("|") and not line.startswith("| 編號") and not line.startswith("|:--") and not line.startswith("|---"):
+                raw_parts = line.split("|")
+                if len(raw_parts) >= 6 and raw_parts[1].strip().isdigit():
+                    raw_parts[2] = f" {wrap_bold_or_text(raw_parts[2].strip(), voc_map, 'voc')} "
+                    raw_parts[4] = f" {wrap_bold_or_text(raw_parts[4].strip(), voc_map, 'voc')} "
+                    out.append("|".join(raw_parts))
+                    continue
+            out.append(line)
+
+    new_content = "\n".join(out) + ("\n" if content.endswith("\n") else "")
+    if new_content != content:
+        note_path.write_text(new_content, encoding="utf-8")
 
 def update_all_vault_callout_titles(vault_root: Path):
     """Scan both Chunking and Daily Vocabulary directories and normalize all audio callouts."""
@@ -416,12 +618,14 @@ async def process_chunking(vault_root: Path, days: list = None, force: bool = Fa
         update_note_callout(note_file, mp3_name)
         
         if output_mp3.exists() and output_mp3.stat().st_size > 0 and not force:
+            apply_chunking_audio_links(note_file, output_mp3.with_suffix(".json"))
             continue
             
         print(f"[Chunking] Generating Day {day_num:02d} ({note_file.name})...")
         data = parse_chunking_card(note_file)
         cache_dir = base_tmp / f"day_{day_num:02d}"
         await build_chunking_track(data, output_mp3, cache_dir, voice=voice)
+        apply_chunking_audio_links(note_file, output_mp3.with_suffix(".json"))
 
 async def process_vocabulary(vault_root: Path, days: list = None, force: bool = False, voice: str = VOICE_DEFAULT):
     vocab_dir = vault_root / "HML_Wiki" / "concepts" / "23_Daily_Vocabulary_生活單字與對話"
@@ -469,6 +673,11 @@ async def process_vocabulary(vault_root: Path, days: list = None, force: bool = 
                 print(f"[Vocabulary] Generated: {voc_mp3.name}")
                 
         update_vocabulary_note_markdown(note_path)
+        apply_vocabulary_audio_links(
+            note_path,
+            audio_dir / f"Day_{day_num:02d}_Dialogue_Immersion.json",
+            audio_dir / f"Day_{day_num:02d}_Vocabulary_Immersion.json",
+        )
 
 async def main():
     parser = argparse.ArgumentParser(description="Generate Audio Immersion for Chunking (24) & Vocabulary (23)")

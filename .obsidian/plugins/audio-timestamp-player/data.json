@@ -1,0 +1,9 @@
+{
+  "language": "en",
+  "audioNavigationBehavior": "continue",
+  "videoNavigationBehavior": "continue",
+  "videoDisplayMode": "expanded",
+  "videoPlayerWidth": 480,
+  "videoPlayerHeight": 320,
+  "videoResizeEnabled": true
+}

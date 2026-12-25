@@ -1,0 +1,10 @@
+{
+	"id": "audio-timestamp-player",
+	"name": "Audio Timestamp Player",
+	"version": "1.2.0",
+	"minAppVersion": "1.5.0",
+	"description": "Play audio and video embeds from clickable transcript timestamps.",
+	"author": "IT039",
+	"authorUrl": "https://github.com/ITNQ18",
+	"isDesktopOnly": false
+}

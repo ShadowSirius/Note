@@ -4,21 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "7409f8e65527aa3b",
+        "id": "516bad5039120596",
         "type": "tabs",
         "children": [
           {
-            "id": "8d2588bd87662e5a",
+            "id": "277deef2871367d7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/Day62_2026-11-08_該週複合混用情境實戰對話與總複習.md",
-                "mode": "source",
-                "source": false
+                "file": "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_01_Chunking_Training.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Day62_2026-11-08_該週複合混用情境實戰對話與總複習"
+              "title": "Day_01_Chunking_Training"
             }
           }
         ]
@@ -182,7 +185,7 @@
       "bases:建立新的 base": false
     }
   },
-  "active": "8d2588bd87662e5a",
+  "active": "277deef2871367d7",
   "lastOpenFiles": [
     "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/audio/Day_99_Vocabulary_Immersion.mp3",
     "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/audio/Day_98_Vocabulary_Immersion.mp3",
@@ -195,31 +198,31 @@
     "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/audio/Day_90_Vocabulary_Immersion.mp3",
     "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/audio/Day_88_Vocabulary_Immersion.mp3",
     "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/audio/Day_87_Vocabulary_Immersion.mp3",
-    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_74_Chunking_Training.md",
-    "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/Day38_2026-10-15_日本水族館漫遊、海豚表演與水母療癒.md",
-    "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/Day41_2026-10-18_該週複合混用情境實戰對話與總複習.md",
-    "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/Day28_2026-10-05_日本銀行開戶、ATM操作與提款轉帳.md",
-    "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/Day23_2026-09-30_日本美髮沙龍體驗、剪髮造型與洗護.md",
-    "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/Day22_2026-09-29_日本地震應對、防災物資與緊急避難.md",
-    "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/Day20_2026-09-27_日本百圓店與生活便利雜貨採買.md",
-    "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/Day34_2026-10-11_該週複合混用情境實戰對話與總複習.md",
-    "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/Day33_2026-10-10_該週核心單字跨情境交錯總複習.md",
-    "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/Day14_2026-09-21_日本神社與寺廟參拜、求籤與御守祈福.md",
-    "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/Day45_2026-10-22_日本公車車內實境廣播、下車安全與零錢兌換.md",
-    "HML_Wiki/concepts/12_Core_Vocabulary/JP_Vocab_14_dates_frequency.md",
-    "HML_Wiki/concepts/12_Core_Vocabulary/JP_Vocab_13_time_expressions.md",
-    "HML_Wiki/concepts/12_Core_Vocabulary/JP_Vocab_11_adverbs_connectors.md",
-    "HML_Wiki/concepts/12_Core_Vocabulary/JP_Vocab_09_work_school.md",
-    "HML_Wiki/concepts/12_Core_Vocabulary/JP_Vocab_08_body_health.md",
-    "HML_Wiki/concepts/12_Core_Vocabulary/JP_Vocab_06_places_transport.md",
-    "HML_Wiki/concepts/12_Core_Vocabulary/JP_Vocab_07_objects_home.md",
-    "HML_Wiki/concepts/12_Core_Vocabulary/JP_Vocab_04_people_family.md",
-    "HML_Wiki/concepts/08_Japanese_Grammar_50/JP_Grammar_50_C10_verb_types_te_form.md",
-    "HML_Wiki/concepts/08_Japanese_Grammar_50/JP_Grammar_50_C05_shoju_verbs.md",
-    "HML_Wiki/concepts/08_Japanese_Grammar_50/Japanese_Grammar_50_ocr.md",
-    "HML_Wiki/concepts/08_Japanese_Grammar_50/Japanese_Grammar_50_Index.md",
-    "HML_Wiki/concepts/10_Basic_English_850/Basic_English_Map.canvas",
-    "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/Day24_2026-10-01_日本拉麵店選購、食券機操作與客製化口味.md",
-    "HML_Wiki/concepts/10_Basic_English_850/Basic_English_Phrasal_Verbs.md"
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_34_Chunking_Training.md",
+    "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/Day06_2026-09-13_日常社交寒暄、近況關心與休閒邀約.md",
+    "HML_Wiki/concepts/23_Daily_Vocabulary_生活單字與對話/Day02_2026-09-09_便利商店與超市日常購物.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day34_ClickPlay_Test.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_37_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_45_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_35_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_91_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_59_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_92_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_94_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_99_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_67_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_57_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_56_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_55_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_54_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_53_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_52_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_51_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_62_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_75_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_80_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_83_Chunking_Training.md",
+    "HML_Wiki/concepts/24_Chunking_語塊與聽力自動化/Day_97_Chunking_Training.md",
+    "HML_Wiki/concepts/10_Basic_English_850/Basic_English_Map.canvas"
   ]
 }
